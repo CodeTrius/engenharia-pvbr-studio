@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "suiteVersion": "PVBR Public Parity 1.0",
+  "caseId": "exemplo-sao-paulo-fixed-01",
+  "revision": 1,
+  "title": "Exemplo fixo em São Paulo",
+  "description": "Manifesto candidato. Substitua todos os valores pelos produzidos pelo caso real.",
+  "scope": "end-to-end",
+  "acceptanceProfileId": "pvsyst-hourly-stage-gates-v1",
+  "requiredStages": [
+    "ghi",
+    "poa",
+    "effective-poa",
+    "dc-array",
+    "ac-inverter",
+    "grid"
+  ],
+  "reference": {
+    "software": "PVsyst",
+    "softwareVersion": "8.x.y",
+    "sourceFile": "substitua-pelo-arquivo.csv",
+    "checksum": "fnv1a-00000000",
+    "timestampConvention": "interval-end",
+    "basis": "pv-generation",
+    "exportedAt": "2026-01-01T00:00:00.000Z",
+    "redistribution": "restricted",
+    "sourceUrl": null
+  },
+  "expected": {
+    "simulationInputFingerprint": "substitua-pelo-fingerprint-da-simulacao",
+    "climateChecksum": "substitua-pelo-checksum-climatico",
+    "simulationModelVersion": "substitua-pela-versao-exata-do-motor"
+  },
+  "review": {
+    "status": "candidate",
+    "reviewer": null,
+    "organization": null,
+    "evidenceUrl": null,
+    "reviewedAt": null
+  },
+  "notes": [
+    "Exemplo estrutural; não representa um benchmark executado.",
+    "Casos candidatos não autorizam alegação pública de equivalência."
+  ]
+}

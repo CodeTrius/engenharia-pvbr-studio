@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1786312148213,
+      "tag": "0000_whole_warhawk",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1786591628128,
+      "tag": "0001_late_leper_queen",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1786633200000,
+      "tag": "0002_professional_governance",
+      "breakpoints": true
+    }
+  ]
+}
