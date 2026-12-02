@@ -69,6 +69,8 @@ por validação independente e pelos critérios de aceite do roadmap.
 
 ## Desenvolvimento
 
+Para preparar uma cópia local, execute `npm ci`. Na ausência de `.openai/hosting.json`, o Vite usa `DB` para o banco D1 e `CLIMATE_FILES` para o bucket R2 local. Se o arquivo de hospedagem estiver presente, seus nomes de binding têm precedência.
+
 - `npm run dev`: inicia a aplicação local;
 - `npm run build`: gera a versão de produção;
 - `npm run typecheck`: valida os tipos TypeScript e os contratos do Worker;
